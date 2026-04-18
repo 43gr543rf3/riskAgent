@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+agentscope
+pydantic
+pydantic-settings
+python-dotenv

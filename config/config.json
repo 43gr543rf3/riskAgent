@@ -1,0 +1,19 @@
+{
+    "default_model": "qwen-max",
+    "models": {
+        "qwen-max": {
+            "config_name": "qwen-max",
+            "model_type": "openai_chat",
+            "model_name": "qwen-max",
+            "api_key_env": "DASHSCOPE_API_KEY",
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+        },
+        "qwen-plus": {
+            "config_name": "qwen-plus",
+            "model_type": "openai_chat",
+            "model_name": "qwen-plus",
+            "api_key_env": "DASHSCOPE_API_KEY",
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+        }
+    }
+}
